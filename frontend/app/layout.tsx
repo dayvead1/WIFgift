@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { PrivyAuthProvider } from "./privy-provider";
 
 export const metadata: Metadata = {
   title: "WIF Gift",
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><PrivyAuthProvider>{children}</PrivyAuthProvider></body>
     </html>
   );
 }
